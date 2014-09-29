@@ -23,3 +23,17 @@ Four-Step Method to Designing an Individual Dimensional Model
 *  Step 3: Choose the (Conformed) Dimensions
 *  Step 4: Choose the Facts
 * Data realities
+
+Step1.Choose the Business Process:
+ Choose one with most impact, Initially use a single operational source
+ Easy and fast to build, low risk or failure
+
+Step2.Declare the Grain
+ALWAYS choose the LOWEST possible (and of course meaningful) grain of each dimension.(means more detail)
+
+Step 3: Choose the Dimensions
+Add all possibly relevant dimensions and many describe attribute values (discrete, text-like attributes)
+
+Step 4: Choose the Facts
+Percentages and ratios: Also store numerator and denominator
+
