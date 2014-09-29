@@ -11,3 +11,6 @@ Dimensional Model Components
 * >  -Contains textual description of business
 * >  -MANY dimensional attributes
 * >  -Used to specify query constraints
+
+The Star Join Schema.
+It is the simplest style of data mart schema. The star schema consists of one or more fact tables referencing any number of dimension tables.
