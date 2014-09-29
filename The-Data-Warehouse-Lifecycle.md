@@ -14,3 +14,12 @@ Dimensional Model Components
 
 The Star Join Schema.
 It is the simplest style of data mart schema. The star schema consists of one or more fact tables referencing any number of dimension tables.
+
+Four-Step Method to Designing an 
+Individual Dimensional Model
+ Step 1: Choose the Business Process to Model 
+ Step 2: Declare the Grain
+ Step 3: Choose the (Conformed) Dimensions
+ Step 4: Choose the Facts
+Business Requirements
+Data realities
