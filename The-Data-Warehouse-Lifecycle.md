@@ -8,6 +8,6 @@ Data warehouse is a system used for reporting and data analysis. Integrating dat
 Dimensional Model Components
 * FACT table: Primary table where numeric performance measures for a business process are stored.
 * Dimensional tables
->  -Contains textual description of business
->  -MANY dimensional attributes
->  -Used to specify query constraints
+* >  -Contains textual description of business
+* >  -MANY dimensional attributes
+* >  -Used to specify query constraints
