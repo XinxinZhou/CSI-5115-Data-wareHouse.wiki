@@ -1,0 +1,13 @@
+Also called Business Dimensional Lifecycle by the author.
+
+What is a data warehouse?
+Data warehouse is a system used for reporting and data analysis. Integrating data from one or more disparate sources creates a central repository of data, a data warehouse (DW). The Characteristics of Data warehouse are Integrated, Subject‐oriented, Time‐Variant, Non‐Volatile(不变动).DW is used for decision support.
+
+***
+
+Dimensional Model Components
+* FACT table: Primary table where numeric performance measures for a business process are stored.
+* Dimensional tables
+1.   Contains textual description of business
+1.   MANY dimensional attributes
+1.   Used to specify query constraints
