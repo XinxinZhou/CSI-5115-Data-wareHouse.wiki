@@ -40,3 +40,6 @@ Percentages and ratios: Also store numerator and denominator
 Data mart:
 数据集市(Data Mart) ，也叫数据市场，是一个从操作的数据和其他的为某个特殊的专业人员团体服务的数据源中收集数据的仓库。从范围上来说，数据集市是从企业范围的数据库、数据仓库，或者是更加专业的数据仓库中抽取出来的。数据集市，是数据仓库（Data Warehouse）的一种特殊形式。资料超市的创建是在有具体的、预先定义好了的对被选数据分组并配置的需求基础之上的。
 A data mart is the access layer of the data warehouse environment that is used to get data out to the users. The data mart is a subset of the data warehouse that is usually oriented to a specific business line or team. 
+
+How do we model them together????
+ DW Bus Architecture Matrix Approach
