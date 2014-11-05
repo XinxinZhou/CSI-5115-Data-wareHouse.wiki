@@ -27,3 +27,9 @@ Steps:
 **Managing.** Managing the related systems and processes of the ETL environment in a coherent manner
 
 
+***
+
+
+Subsystem 1 --- Data Profiling 
+Select Distinct query.
+
